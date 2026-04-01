@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POLIS Journal — Pi Lambda Sigma</title>
+  <meta name="description" content="The POLIS Journal — undergraduate research and policy analysis from Penn students.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .journal-hero { padding: calc(var(--nav-h) + 5rem) 0 0; position:relative; overflow:hidden; background:var(--bg); border-bottom:1px solid var(--rule-strong); }
+    .journal-hero-inner { display:grid; grid-template-columns:1fr 1fr; gap:0; align-items:end; }
+    .journal-hero-text-col { padding-bottom:5rem; position:relative; z-index:1; }
+    .journal-big-text { text-align:right; padding-bottom:3rem; pointer-events:none; }
+    .ghost-text { font-family:var(--font-display); font-size:clamp(5rem,12vw,10.5rem); font-weight:700; font-style:italic; color:transparent; -webkit-text-stroke:1px rgba(29,45,74,0.1); line-height:0.88; user-select:none; display:block; }
+    [data-theme="dark"] .ghost-text { -webkit-text-stroke:1px rgba(196,160,96,0.12); }
+    @media(max-width:768px){ .journal-hero-inner{grid-template-columns:1fr;} .journal-big-text{display:none;} }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        POLIS
+        <span class="nav-logo-sub">Pi Lambda Sigma &middot; Penn</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="network.html">Network</a></li>
+        <li><a href="fellows.html">Fellows</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="recruitment.html">Recruitment</a></li>
+        <li><a href="journal.html">Journal</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <span class="theme-toggle-thumb"></span>
+          <span class="theme-toggle-icon moon">&#9790;</span>
+          <span class="theme-toggle-icon sun">&#9728;</span>
+        </button>
+        <button class="nav-toggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="network.html">Network</a>
+    <a href="fellows.html">Fellows</a>
+    <a href="events.html">Events</a>
+    <a href="recruitment.html">Recruitment</a>
+    <a href="journal.html">Journal</a>
+  </div>
+
+
+  <section class="journal-hero">
+    <div class="journal-hero-inner container">
+      <div class="journal-hero-text-col">
+        <span class="label" style="display:block; margin-bottom:1rem;">Student Publication</span>
+        <h1>The POLIS<br><em>Journal</em></h1>
+        <p style="margin-top:1.5rem; color:var(--ink-muted); max-width:480px; font-size:1.1rem; font-style:italic;">Undergraduate research and analysis on government, policy, and international affairs &mdash; written by Penn students, edited by POLIS fellows.</p>
+      </div>
+      <div class="journal-big-text">
+        <span class="ghost-text">POLIS</span>
+        <span class="ghost-text">Journal</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">Issues</span>
+        <h2>Published Editions</h2>
+        <p>Each issue features original research, policy analysis, and commentary from Penn undergraduates across all schools.</p>
+      </div>
+
+      <div class="reveal">
+        <div class="issue-card">
+          <div class="issue-spine">
+            <span class="issue-vol">Volume III</span>
+            <span class="issue-year">2026</span>
+          </div>
+          <div class="issue-body">
+            <h3>Issue III &mdash; Spring 2026</h3>
+            <div class="issue-tags">
+              <span class="issue-tag">Geopolitics</span>
+              <span class="issue-tag">Economic Policy</span>
+              <span class="issue-tag">National Security</span>
+            </div>
+            <p>The most recent edition featuring undergraduate research on Indo-Pacific strategy, domestic fiscal policy, and AI governance frameworks.</p>
+            <a href="#" class="btn btn-primary" style="font-size:0.72rem; padding:0.65rem 1.4rem;">Read Issue</a>
+          </div>
+        </div>
+        <div class="issue-card">
+          <div class="issue-spine">
+            <span class="issue-vol">Volume II</span>
+            <span class="issue-year">2025</span>
+          </div>
+          <div class="issue-body">
+            <h3>Issue II &mdash; Fall 2025</h3>
+            <div class="issue-tags">
+              <span class="issue-tag">Climate Policy</span>
+              <span class="issue-tag">Intelligence</span>
+              <span class="issue-tag">Trade</span>
+            </div>
+            <p>Analysis of loss and damage financing, AUKUS implications for the Pacific, and the evolving role of intelligence in modern diplomacy.</p>
+            <a href="#" class="btn btn-outline" style="font-size:0.72rem; padding:0.65rem 1.4rem;">Read Issue</a>
+          </div>
+        </div>
+        <div class="issue-card">
+          <div class="issue-spine">
+            <span class="issue-vol">Volume I</span>
+            <span class="issue-year">2025</span>
+          </div>
+          <div class="issue-body">
+            <h3>Issue I &mdash; Spring 2025</h3>
+            <div class="issue-tags">
+              <span class="issue-tag">Democracy</span>
+              <span class="issue-tag">Development</span>
+              <span class="issue-tag">Foreign Policy</span>
+            </div>
+            <p>The inaugural edition of the POLIS Journal, featuring essays on democratic backsliding, post-conflict reconstruction, and U.S. foreign aid reform.</p>
+            <a href="#" class="btn btn-outline" style="font-size:0.72rem; padding:0.65rem 1.4rem;">Read Issue</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-sm">
+    <div class="container">
+      <div class="callout reveal">
+        <span class="label" style="display:block; margin-bottom:1rem;">Contribute</span>
+        <h2>Submit to the Journal</h2>
+        <p>Penn undergraduates are encouraged to submit research papers, policy memos, and analytical essays for consideration in future issues.</p>
+        <a href="mailto:polisupenn@gmail.com" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>POLIS</h3>
+          <p>Pi Lambda Sigma &mdash; the University of Pennsylvania&rsquo;s premier nonpartisan pre-professional government society.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="index.html">Home</a>
+          <a href="network.html">Network</a>
+          <a href="fellows.html">Fellows</a>
+          <a href="events.html">Events</a>
+        </div>
+        <div class="footer-col">
+          <h4>Join</h4>
+          <a href="recruitment.html">Apply</a>
+          <a href="journal.html">POLIS Journal</a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSczFYKmAfR-e9em0fsbexaH1WnpUkUtWCl-EkOU3zT4IGx6vA/viewform?usp=header" target="_blank">Mailing List</a>
+        </div>
+        <div class="footer-col">
+          <h4>Social</h4>
+          <a href="https://www.instagram.com/polisupenn/" target="_blank">Instagram</a>
+          <a href="https://www.linkedin.com/company/pi-lambda-sigma-university-of-pennsylvania/" target="_blank">LinkedIn</a>
+          <a href="https://www.facebook.com/polisupenn/" target="_blank">Facebook</a>
+          <a href="https://pennclubs.com/club/pi-lambda-sigma/" target="_blank">Penn Clubs</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Pi Lambda Sigma, University of Pennsylvania. All rights reserved.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/polisupenn/" target="_blank" aria-label="Instagram">ig</a>
+          <a href="https://www.linkedin.com/company/pi-lambda-sigma-university-of-pennsylvania/" target="_blank" aria-label="LinkedIn">in</a>
+          <a href="https://www.facebook.com/polisupenn/" target="_blank" aria-label="Facebook">fb</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
